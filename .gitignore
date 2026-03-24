@@ -1,0 +1,25 @@
+# Raw data — too large to commit
+data/raw/
+data/cleaned/
+
+# Spark internals
+derby.log
+metastore_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
